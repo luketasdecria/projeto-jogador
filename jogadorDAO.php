@@ -1,7 +1,7 @@
 <?php
 
-require_once "../model/Jogador.php";
-require_once "../util/Conexao.php";
+require_once ("model/Jogador.php");
+require_once ("/util/Conexao.php");
 
 class JogadorDAO {
 
